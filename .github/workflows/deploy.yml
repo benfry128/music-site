@@ -12,6 +12,6 @@ jobs:
       - name: Test
         run: |
           secret=${{ secrets.SECRET }}
-          echo "$secret"
+          echo "$secret  hello"
 #          echo "::add-mask::$SPOTIFY_CLIENT_ID"
 #          echo ::add-mask::$SPOTIFY_CLIENT_SECRET
