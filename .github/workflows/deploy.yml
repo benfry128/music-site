@@ -1,0 +1,17 @@
+﻿name: deploy
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: Production
+    
+    steps:
+      - name: Test
+        run: |
+          secret=${{ secrets.SECRET }}
+          echo "$secret"
+#          echo "::add-mask::$SPOTIFY_CLIENT_ID"
+#          echo ::add-mask::$SPOTIFY_CLIENT_SECRET
